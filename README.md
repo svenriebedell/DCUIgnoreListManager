@@ -1,5 +1,15 @@
 # Dell Command | Update - Ignore List Manager
 
+## ⚠️ Important Notice — Repository End of Life (EOL)
+
+**Dell Command | Update**, starting with **Version 5.7**, natively supports the ability to
+block specific Driver Update Packages based on their **Software Bundle ID (SWB)**. This means
+the functionality previously provided by this repository can now be handled **directly within
+Dell Command | Update** itself — no additional tooling required.
+
+**As a result, this repository is now considered End of Life (EOL)** and will no longer be
+actively maintained or updated.
+
 Lastes Version 1.1.4  (11/03/2023)
 
 ### Changelog:
